@@ -1,0 +1,6 @@
+@ProyectoIntegrador_GolMundial_HostAddress = http://localhost:5290
+
+GET {{ProyectoIntegrador_GolMundial_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
