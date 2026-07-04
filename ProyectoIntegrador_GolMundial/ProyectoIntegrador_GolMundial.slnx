@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="ProyectoIntegrador_GolMundial.ApiConsumer/ProyectoIntegrador_GolMundial.ApiConsumer.csproj" Id="266bd162-0ee8-4a19-b9ea-af089138c9e9" />
+  <Project Path="ProyectoIntegrador_GolMundial.ApiTest/ProyectoIntegrador_GolMundial.ApiTest.csproj" Id="a9cf9e11-7f9e-4e7e-8bbc-9588d994c182" />
+  <Project Path="ProyectoIntegrador_GolMundial.Modelos/ProyectoIntegrador_GolMundial.Modelos.csproj" Id="4980191b-c64b-4df3-8fd0-afea5abad449" />
   <Project Path="ProyectoIntegrador_GolMundial/ProyectoIntegrador_GolMundial.csproj" />
 </Solution>
